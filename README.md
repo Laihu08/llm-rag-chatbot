@@ -1,5 +1,9 @@
 # LLM RAG Chatbot (OpenAI / Ollama + ChromaDB)
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="LLM RAG Chatbot: Ask a knowledge base with OpenAI or local Ollama">
+</p>
+
 This project is a **local AI chatbot** that retrieves and generates answers based on a knowledge base.  
 It supports **two AI model options**:
 - ✅ **OpenAI GPT (API-based)**
